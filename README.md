@@ -4,7 +4,7 @@
 
 ## Letöltés
 
-**[MérőMester béta 7 letöltése](https://github.com/hondagyrox02-glitch/MeroMester-letoltes/releases/latest/download/MeroMester-beta.apk)** (kb. 7 MB, Android 8 vagy újabb)
+**[MérőMester béta 7 letöltése](https://github.com/hondagyrox02-glitch/MeroMester-letoltes/raw/main/MeroMester-beta.apk)** (kb. 7 MB, Android 8 vagy újabb)
 
 ## Telepítés
 

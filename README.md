@@ -4,7 +4,7 @@
 
 ## Letöltés
 
-**[MérőMester béta 7 letöltése](https://github.com/hondagyrox02-glitch/MeroMester-letoltes/raw/main/MeroMester-beta.apk)** (kb. 7 MB, Android 8 vagy újabb)
+**[MérőMester béta 13 letöltése](https://github.com/hondagyrox02-glitch/MeroMester-letoltes/raw/main/MeroMester-beta.apk)** (kb. 7 MB, Android 8 vagy újabb)
 
 ## Telepítés
 
@@ -17,11 +17,17 @@
 - Belső felújítás, villamosság, napelem, víz, gáz, fűtés, klíma és hőszivattyú
 - Elmentett munkák ügyfelenként, emlékeztetővel
 - Fizetési ütemezés, pótmunka, szerződés
-- Saját árlista, logó és fotók az ajánlathoz
+- Saját tételek és árlista, logó és fotók az ajánlathoz
+- Kész sablonok, kereső, magyarázat a nehezebb szakszavakhoz
 - Méretek diktálása, biztonsági mentés
+- Google-belépéssel ugyanazok a munkák telefonon és gépen
 
 ## Jó tudni
 
-Ez béta verzió, fejlesztés alatt áll. Az árak tájékoztató értékek, ajánlat küldése előtt ellenőrizd a számokat. Az adataid a telefonodon tárolódnak, ezért készíts rendszeresen biztonsági mentést az appban.
+Ez béta verzió, fejlesztés alatt áll. Az árak tájékoztató értékek, ajánlat küldése előtt ellenőrizd a számokat.
+
+Az app fiók nélkül is használható. Ilyenkor az adataid csak a telefonodon tárolódnak, ezért készíts rendszeresen biztonsági mentést az appban.
+
+A Google-belépés egyelőre csak a meghívott tesztelőknek működik. Náluk a munkák egy uniós szerveren, a saját fiókjukban is megvannak.
 
 Hibát találtál? Írj az appból: Menü, Visszajelzés küldése.
